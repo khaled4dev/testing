@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.aero-container {
+  /* background-color: aliceblue; */
+  padding: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo {
+    font-size: 16px;
+    color: #1e1e1e;
+  }
+
+  nav {
+    ul {
+      display: flex;
+      gap: 14px;
+      li {
+        list-style: none;
+
+        a {
+          text-decoration: none;
+          color: #1e1e1e;
+          font-size: 14px;
+          background-color: #ddd;
+          padding: 4px 6px;
+          border-radius: 20px;
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  .aero-buttons{
+    display: flex;
+    gap: 10px;
+
+    a{
+        background-color: #232323;
+        text-decoration: none;
+        padding: 10px 12px;
+        border-radius: 20px;
+        color: #fff;
+        font-size: 14px;
+    }
+
+    select{
+        background-color: transparent;
+        text-decoration: none;
+        padding: 10px 12px;
+        border-radius: 20px;
+        color: #000;
+        font-size: 14px; 
+    }
+  }
+}
+
+main{
+    max-width: 60%;
+    margin: 40px auto;
+    
+    .aro-content{
+       text-align: center;
+       h1{
+        max-width: 60%;
+        margin: 0 auto 18px auto ;
+        color: #212121;
+        font-size: 36px;
+        font-weight: bold;
+        line-height: 1;
+       } 
+       p{
+        font-size: 14px;
+       }
+    }
+
+    .bottom-img{
+      margin-top: 40px;
+      .bg-aro{
+        height: 420px;
+        background-image: url('./areosense-bg.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        border-radius: 20px;
+        display: flex;
+        align-items: end;
+        justify-content: flex-end;
+        padding: 20px;
+
+        .img-box{
+          background-color: #fff;
+          /* padding-left: 10px;
+          padding-right: 5px;
+          padding-bottom: 10px;
+          padding-top: 10px; */
+
+          padding: 16px 6px 16px 16px ;
+          border-radius: 15px;
+
+          span{
+            background-color: #232323;
+            padding: 10px;
+            color: #fff;
+            border-radius: 8px;
+          }
+        }
+        }
+    }
+}
